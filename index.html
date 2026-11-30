@@ -53,13 +53,15 @@
 <section class="hero" id="inicio">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow">Atendimento em Limeira, SP</p>
       <h1>Cuidado profissional <em>na sua casa</em>
 </h1>
       <p>Enfermagem, fisioterapia, fonoaudiologia e outros serviços para quem precisa de assistência no dia a dia.</p>
-      <div class="actions">
-        <a class="btn primary" href="https://wa.me/5519999512936?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20os%20atendimentos%20da%20Cuidar%20Bem." target="_blank" rel="noopener noreferrer">Fale pelo WhatsApp</a>
-        <a class="btn outline" href="#servicos">Ver serviços</a>
+      <div class="hero-contact">
+        <p class="eyebrow">Atendimento em <strong>Limeira, SP</strong></p>
+        <div class="actions">
+          <a class="btn primary" href="https://wa.me/5519999512936?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20os%20atendimentos%20da%20Cuidar%20Bem." target="_blank" rel="noopener noreferrer">Fale pelo WhatsApp</a>
+          <a class="btn outline" href="#servicos">Ver serviços</a>
+        </div>
       </div>
     </div>
     <figure class="hero-photo">
@@ -74,10 +76,16 @@
 <div>
 <h2>Serviços de saúde e assistência</h2>
 </div>
-<p>Consulte a equipe sobre a disponibilidade e a forma de atendimento de cada serviço.</p>
+<p>Escolha o tipo de atendimento e consulte a disponibilidade pelo WhatsApp.</p>
 </div>
-<div class="services">
-
+<nav class="service-nav" aria-label="Categorias de serviços">
+  <a href="#enfermagem-em-casa">Enfermagem em casa</a>
+  <a href="#consultas-e-terapias">Consultas e terapias</a>
+  <a href="#cuidado-hospitalar">No hospital</a>
+</nav>
+<section class="service-group" id="enfermagem-em-casa" aria-labelledby="enfermagem-em-casa-titulo">
+  <h3 id="enfermagem-em-casa-titulo">Enfermagem em casa</h3>
+  <div class="services">
 <article class="service service-photo">
 <figure class="service-figure">
 <img src="assets/plantoes-de-enfermagem.webp" alt="Profissional de enfermagem conversando com um senhor à mesa" width="900" height="600" loading="lazy" decoding="async">
@@ -89,12 +97,62 @@
 <path d='M9 3h6v6h6v6h-6v6H9v-6H3V9h6z'/>
 </svg>
 </span>
-<h3>Plantões de enfermagem</h3>
+<h4>Plantões de enfermagem</h4>
 <p>Assistência domiciliar conforme as necessidades do paciente. Consulte a disponibilidade.</p>
-<a class="service-link" href="https://wa.me/5519999512936?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20plant%C3%B5es%20de%20enfermagem%20na%20Cuidar%20Bem." target="_blank" rel="noopener noreferrer">Consultar serviço</a>
+<a class="service-link" aria-label="Consultar plantões de enfermagem pelo WhatsApp" href="https://wa.me/5519999512936?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20plant%C3%B5es%20de%20enfermagem%20na%20Cuidar%20Bem." target="_blank" rel="noopener noreferrer">Consultar serviço</a>
 </div>
 </article>
 
+<article class="service">
+<span class="iconbox">
+<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<rect x='5' y='5' width='14' height='16' rx='2'/>
+<path d='m9 14 2 2 4-4M9 3h6v4H9z'/>
+</svg>
+</span>
+<h4>Avaliação de enfermagem</h4>
+<p>Identificação de necessidades e planejamento da assistência.</p>
+<a class="service-link" aria-label="Consultar avaliação de enfermagem pelo WhatsApp" href="https://wa.me/5519999512936?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20avalia%C3%A7%C3%A3o%20de%20enfermagem%20na%20Cuidar%20Bem." target="_blank" rel="noopener noreferrer">Consultar serviço</a>
+</article>
+
+<article class="service">
+<span class="iconbox">
+<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<rect x='3' y='8' width='18' height='8' rx='4' transform='rotate(-45 12 12)'/>
+<path d='m10 10 4 4'/>
+</svg>
+</span>
+<h4>Curativos</h4>
+<p>Cuidados com feridas e troca de curativos conforme avaliação.</p>
+<a class="service-link" aria-label="Consultar curativos pelo WhatsApp" href="https://wa.me/5519999512936?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20curativos%20na%20Cuidar%20Bem." target="_blank" rel="noopener noreferrer">Consultar serviço</a>
+</article>
+
+<article class="service">
+<span class="iconbox">
+<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d='M5 19a5 5 0 0 1 0-7l7-7a5 5 0 0 1 7 7l-7 7a5 5 0 0 1-7 0Zm3-10 7 7'/>
+</svg>
+</span>
+<h4>Administração de medicações</h4>
+<p>Administração conforme prescrição e orientação profissional.</p>
+<a class="service-link" aria-label="Consultar administração de medicações pelo WhatsApp" href="https://wa.me/5519999512936?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20administra%C3%A7%C3%A3o%20de%20medica%C3%A7%C3%B5es%20na%20Cuidar%20Bem." target="_blank" rel="noopener noreferrer">Consultar serviço</a>
+</article>
+
+<article class="service">
+<span class="iconbox">
+<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d='M12 3C9 7 5 11 5 15a7 7 0 0 0 14 0c0-4-4-8-7-12Z'/>
+</svg>
+</span>
+<h4>Banhos a domicílio</h4>
+<p>Auxílio na higiene pessoal, respeitando a privacidade e o conforto.</p>
+<a class="service-link" aria-label="Consultar banhos a domicílio pelo WhatsApp" href="https://wa.me/5519999512936?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20banhos%20a%20domic%C3%ADlio%20na%20Cuidar%20Bem." target="_blank" rel="noopener noreferrer">Consultar serviço</a>
+</article>
+  </div>
+</section>
+<section class="service-group" id="consultas-e-terapias" aria-labelledby="consultas-e-terapias-titulo">
+  <h3 id="consultas-e-terapias-titulo">Consultas e terapias</h3>
+  <div class="services">
 <article class="service service-photo">
 <figure class="service-figure">
 <img src="assets/fisioterapia-em-casa.webp" alt="Fisioterapeuta orientando uma atividade sentada com uma paciente" width="900" height="600" loading="lazy" decoding="async">
@@ -106,9 +164,9 @@
 <path d='M2 12h5l3-8 4 16 3-8h5'/>
 </svg>
 </span>
-<h3>Fisioterapia em casa</h3>
+<h4>Fisioterapia em casa</h4>
 <p>Cuidado voltado à mobilidade, recuperação e bem-estar.</p>
-<a class="service-link" href="https://wa.me/5519999512936?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20fisioterapia%20em%20casa%20na%20Cuidar%20Bem." target="_blank" rel="noopener noreferrer">Consultar serviço</a>
+<a class="service-link" aria-label="Consultar fisioterapia em casa pelo WhatsApp" href="https://wa.me/5519999512936?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20fisioterapia%20em%20casa%20na%20Cuidar%20Bem." target="_blank" rel="noopener noreferrer">Consultar serviço</a>
 </div>
 </article>
 
@@ -124,9 +182,9 @@
 <circle cx='19' cy='11' r='2'/>
 </svg>
 </span>
-<h3>Médico clínico</h3>
+<h4>Médico clínico</h4>
 <p>Atendimento clínico geral mediante agendamento e disponibilidade.</p>
-<a class="service-link" href="https://wa.me/5519999512936?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20m%C3%A9dico%20cl%C3%ADnico%20na%20Cuidar%20Bem." target="_blank" rel="noopener noreferrer">Consultar serviço</a>
+<a class="service-link" aria-label="Consultar médico clínico pelo WhatsApp" href="https://wa.me/5519999512936?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20m%C3%A9dico%20cl%C3%ADnico%20na%20Cuidar%20Bem." target="_blank" rel="noopener noreferrer">Consultar serviço</a>
 </div>
 </article>
 
@@ -136,68 +194,27 @@
 <path d='M20 12a8 8 0 0 1-8 8H4l2-5a8 8 0 1 1 14-3Z M8 11h8M8 14h5'/>
 </svg>
 </span>
-<h3>Fonoaudiologia</h3>
+<h4>Fonoaudiologia</h4>
 <p>Atendimento especializado em comunicação e funções relacionadas, conforme avaliação.</p>
-<a class="service-link" href="https://wa.me/5519999512936?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20fonoaudiologia%20na%20Cuidar%20Bem." target="_blank" rel="noopener noreferrer">Consultar serviço</a>
+<a class="service-link" aria-label="Consultar fonoaudiologia pelo WhatsApp" href="https://wa.me/5519999512936?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20fonoaudiologia%20na%20Cuidar%20Bem." target="_blank" rel="noopener noreferrer">Consultar serviço</a>
 </article>
-
+  </div>
+</section>
+<section class="service-group" id="cuidado-hospitalar" aria-labelledby="cuidado-hospitalar-titulo">
+  <h3 id="cuidado-hospitalar-titulo">No hospital</h3>
+  <div class="services">
 <article class="service">
 <span class="iconbox">
 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
 <path d='M3 19V7m18 12v-8a2 2 0 0 0-2-2H11v7M3 16h18M6 11h3'/>
 </svg>
 </span>
-<h3>Acompanhamento hospitalar</h3>
+<h4>Acompanhamento hospitalar</h4>
 <p>Apoio e acompanhamento ao paciente durante a internação.</p>
-<a class="service-link" href="https://wa.me/5519999512936?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20acompanhamento%20hospitalar%20na%20Cuidar%20Bem." target="_blank" rel="noopener noreferrer">Consultar serviço</a>
+<a class="service-link" aria-label="Consultar acompanhamento hospitalar pelo WhatsApp" href="https://wa.me/5519999512936?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20acompanhamento%20hospitalar%20na%20Cuidar%20Bem." target="_blank" rel="noopener noreferrer">Consultar serviço</a>
 </article>
-
-<article class="service">
-<span class="iconbox">
-<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-<path d='M12 3C9 7 5 11 5 15a7 7 0 0 0 14 0c0-4-4-8-7-12Z'/>
-</svg>
-</span>
-<h3>Banhos a domicílio</h3>
-<p>Auxílio na higiene pessoal, respeitando a privacidade e o conforto.</p>
-<a class="service-link" href="https://wa.me/5519999512936?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20banhos%20a%20domic%C3%ADlio%20na%20Cuidar%20Bem." target="_blank" rel="noopener noreferrer">Consultar serviço</a>
-</article>
-
-<article class="service">
-<span class="iconbox">
-<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-<path d='M5 19a5 5 0 0 1 0-7l7-7a5 5 0 0 1 7 7l-7 7a5 5 0 0 1-7 0Zm3-10 7 7'/>
-</svg>
-</span>
-<h3>Administração de medicações</h3>
-<p>Administração conforme prescrição e orientação profissional.</p>
-<a class="service-link" href="https://wa.me/5519999512936?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20administra%C3%A7%C3%A3o%20de%20medica%C3%A7%C3%B5es%20na%20Cuidar%20Bem." target="_blank" rel="noopener noreferrer">Consultar serviço</a>
-</article>
-
-<article class="service">
-<span class="iconbox">
-<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-<rect x='5' y='5' width='14' height='16' rx='2'/>
-<path d='m9 14 2 2 4-4M9 3h6v4H9z'/>
-</svg>
-</span>
-<h3>Avaliação de enfermagem</h3>
-<p>Identificação de necessidades e planejamento da assistência.</p>
-<a class="service-link" href="https://wa.me/5519999512936?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20avalia%C3%A7%C3%A3o%20de%20enfermagem%20na%20Cuidar%20Bem." target="_blank" rel="noopener noreferrer">Consultar serviço</a>
-</article>
-
-<article class="service">
-<span class="iconbox">
-<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-<rect x='3' y='8' width='18' height='8' rx='4' transform='rotate(-45 12 12)'/>
-<path d='m10 10 4 4'/>
-</svg>
-</span>
-<h3>Curativos</h3>
-<p>Cuidados com feridas e troca de curativos conforme avaliação.</p>
-<a class="service-link" href="https://wa.me/5519999512936?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20curativos%20na%20Cuidar%20Bem." target="_blank" rel="noopener noreferrer">Consultar serviço</a>
-</article>
-</div>
+  </div>
+</section>
 </div>
 </section>
 <section class="section about" id="sobre">
